@@ -1,0 +1,23 @@
+/
+├── proposals/
+├── research/
+│   ├── README.md
+│   ├── scoring-framework.md
+│   ├── governance-radar.md
+│   └── monitoring-playbook.md
+├── thesis/
+│   ├── validator-economics.md
+│   ├── institutional-adoption.md
+│   ├── fee-market-evolution.md
+│   └── state-compression.md
+├── economic-analysis/
+│   ├── liquidity-effects.md
+│   ├── staking-effects.md
+│   ├── infrastructure-beneficiaries.md
+│   └── market-structure.md
+├── validator-notes/
+│   ├── client-diversity.md
+│   ├── hardware-centralization.md
+│   └── runtime-performance.md
+└── dashboards/
+    └── proposal-tracker.md
